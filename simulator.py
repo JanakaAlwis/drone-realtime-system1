@@ -41,7 +41,7 @@ TOKYO_LAT = 35.6764
 TOKYO_LON = 139.6500
 
 # Reset data every 15 minutes
-RESET_INTERVAL = 900
+RESET_INTERVAL = 1800
 
 # Insert cycle every 3 seconds
 WRITE_INTERVAL = 3
@@ -134,14 +134,14 @@ def run_simulator():
             # -----------------------------------
             for drone in drones:
 
-                # Move toward Tokyo
+                # Curved/random movement toward Tokyo
                 drone["lat"] += (
                     (TOKYO_LAT - drone["lat"]) * 0.01
-                )
+                ) + random.uniform(-0.003, 0.003)
 
                 drone["lon"] += (
                     (TOKYO_LON - drone["lon"]) * 0.01
-                )
+                ) + random.uniform(-0.003, 0.003)
 
                 # Speed variation
                 drone["speed"] += random.uniform(-2, 2)
