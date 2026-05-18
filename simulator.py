@@ -30,7 +30,7 @@ client = MongoClient(
 )
 
 db = client["drone_monitoring"]
-collection = db["drone_telemetry"]
+collection = db["drone_telemetry2"]
 
 # ---------------------------
 # CONFIG (production control)
