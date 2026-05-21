@@ -51,24 +51,42 @@ WRITE_INTERVAL = 3
 # -----------------------------------
 def create_initial_drones():
     return [
+
         {
             "drone_id": "DR001",
             "lat": 36.5000,
             "lon": 141.2000,
             "speed": 120
         },
+
         {
             "drone_id": "DR002",
             "lat": 35.9000,
             "lon": 140.8000,
             "speed": 100
         },
+
         {
             "drone_id": "DR003",
             "lat": 36.1000,
             "lon": 140.3000,
             "speed": 140
+        },
+
+        {
+            "drone_id": "DR004",
+            "lat": 35.3000,
+            "lon": 139.9000,
+            "speed": 110
+        },
+
+        {
+            "drone_id": "DR005",
+            "lat": 36.8000,
+            "lon": 140.7000,
+            "speed": 130
         }
+
     ]
 
 # -----------------------------------
